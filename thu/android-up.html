@@ -11,9 +11,11 @@
 </head><body>
 <header class="topbar"><div class="wrap topbar-in">
   <a class="brand" href="../index.html"><img src="../assets/avatar.svg" alt="Avatar" class="brand-avatar">
-    <span>PHẦN MỀM CỜ TƯỚNG PRO<small>CỜ TƯỚNG · CỜ ÚP · ENGINE · AUTO</small></span></a>
-  <nav class="nav"><a href="../index.html">Trang chủ</a><a href="../index.html#san-pham">Sản phẩm</a><a href="../index.html#trang-thu" class="act">Trang thử</a><a href="../index.html#lien-he">Liên hệ</a></nav>
-  <a class="hotline-top" href="https://zalo.me/0339785919" target="_blank" rel="noopener">Zalo 0339.785.919</a>
+    <span>PHẦN MỀM CỜ TƯỚNG PRO<small>CỜ TƯỚNG · CỜ ÚP · ENGINE · AUTO · VIP</small></span></a>
+  <nav class="nav"><a href="../index.html">Trang chủ</a><a href="../index.html#san-pham">Sản phẩm</a><a href="../index.html#trang-thu" class="act">Trang thử</a><a href="../khach.html">Khách hàng</a><a href="../index.html#lien-he">Liên hệ</a><a href="../admin.html">Admin</a></nav>
+  <div style="display:flex;gap:8px;align-items:center">
+    <a class="hotline-top" href="https://zalo.me/0339785919" target="_blank" rel="noopener">Zalo 0339.785.919</a>
+  </div>
 </div></header>
 <div class="wrap">
 <div class="crumb"><a href="../index.html">Trang chủ</a> › <a href="../san-pham/android-up.html">ĐIỆN THOẠI | CỜ ÚP</a> › Trải nghiệm</div>
@@ -41,8 +43,11 @@
    <label class="lbl">Bạn cầm</label>
    <select id="player"><option value="r">Đỏ (đi trước)</option><option value="b">Đen</option></select>
    <div style="height:10px"></div>
-   <label class="lbl">Mức độ / độ sâu</label>
-   <select id="level"><option value="1">1 · Nhanh</option><option value="2" selected>2 · Cân bằng</option><option value="3">3 · Khai cuộc + sâu</option><option value="4">4 · Sâu nhất</option></select>
+   <label class="lbl">Mức độ</label>
+   <select id="level"><option value="1">1 · Dễ</option><option value="2">2 · Vừa</option><option value="3" selected>3 · Khó</option><option value="4">4 · Rất khó</option><option value="5">5 · VIP</option></select>
+   <div style="height:10px"></div>
+   <label class="lbl">Giao diện bàn cờ (skin)</label>
+   <select id="skin"><option value="go">Gỗ cổ điển</option><option value="xanh">Xanh ngọc</option><option value="den">Đen VIP</option><option value="trang">Trắng sáng</option><option value="do">Đỏ gỗ</option></select>
    <div style="height:10px"></div>
    <label class="lbl">Địa chỉ server (Termux / Windows Server)</label>
    <div class="row" style="flex-wrap:nowrap"><input type="text" id="serverUrl" placeholder="http://192.168.1.20:8080"><button class="btn btn-ghost btn-sm" id="btnRefresh">Kiểm tra</button></div>
@@ -52,7 +57,7 @@
         <input type="checkbox" id="upMode" checked> Giấu quân của máy cho đến khi ăn/quân lộ
       </label>
     </div>
-   <div class="row" style="margin-top:10px"><button class="btn btn-ghost btn-sm" id="btnFallback">Chạy bằng trình duyệt</button></div>
+   <div class="row" style="margin-top:10px"><button class="btn btn-ghost btn-sm" id="btnFallback">Chạy bằng trình duyệt</button><button class="btn btn-ghost btn-sm" id="btnFlip">Lật bàn</button><button class="btn btn-ghost btn-sm" id="btnRules">Luật</button></div>
   </div>
   <div class="panel" style="margin:0"><h3>Lịch sử nước đi</h3><div class="moves" id="moves"></div><div class="hint" id="hint" style="margin-top:8px"></div></div>
  </div>
@@ -62,6 +67,13 @@
  <h3>Về trang trải nghiệm này</h3>
  <p class="hint">Bản thử chạy ngay trong trình duyệt: đủ luật cờ tướng (9×10, cung tướng, cản mã, pháo ăn qua ngòi, đối tướng, chiếu hết), có kho khai cuộc và tìm nước đi theo 4 mức độ. Bạn có thể chuyển sang <b>Chế độ Server Termux</b> để thử cơ chế gọi nước từ điện thoại.</p>
  <p class="hint">Muốn bản đầy đủ / auto / book nâng cao? Nhắn Zalo <a href="https://zalo.me/0339785919" target="_blank" rel="noopener" style="color:var(--gold2)">0339.785.919</a>.</p>
+</div>
+<div class="panel" id="rulesBox" style="display:none;margin-top:14px">
+ <h3>Luật cờ tướng & cờ úp (tóm tắt chuẩn)</h3>
+ <div class="feat" style="margin-top:10px">
+  <div class="feat-item"><h4>Cờ tướng (cờ ngửa)</h4><p><b>Tướng/Soái:</b> đi ngang/dọc 1 ô trong cung, không được đối mặt trực tiếp với Tướng đối phương. <b>Sĩ:</b> đi chéo 1 ô trong cung. <b>Tượng:</b> đi chéo 2 ô, không qua sông, bị chặn mắt thì không đi được. <b>Mã:</b> đi chữ L, bị chặn chân thì không đi được. <b>Xe:</b> đi ngang/dọc tự do. <b>Pháo:</b> đi như Xe nhưng khi ăn phải nhảy qua đúng 1 quân (ngòi). <b>Tốt/Binh:</b> chưa qua sông đi thẳng 1 ô; qua sông được đi thẳng hoặc ngang 1 ô, không đi lùi. Thắng khi <b>chiếu hết</b> (đối phương không còn nước hợp lệ và đang bị chiếu) hoặc đối phương hết nước.</p></div>
+  <div class="feat-item"><h4>Cờ úp</h4><p>Trừ 2 Tướng, các quân còn lại được <b>úp ngẫu nhiên</b>. Quân úp di chuyển theo <b>luật của vị trí xuất phát ban đầu</b> của nó (ví dụ quân đang nằm ở vị trí Mã thì đi như Mã khi còn úp). Khi quân úp đi nước đầu tiên sẽ <b>lật mở</b> và từ đó đi theo đúng quân thật của nó. Quân úp bị ăn cũng bị lật. Tướng vẫn lộ từ đầu, đi trong cung và không đối mặt nhau.</p></div>
+ </div>
 </div>
 <div class="cart-note" style="margin-bottom:26px">
  <b>Mua / hỗ trợ cài đặt: Zalo 0339.785.919</b> · Nhắn Zalo để được tư vấn gói phù hợp, hướng dẫn cài phần mềm, kết nối server và chỉnh cấu hình.
@@ -74,9 +86,13 @@
       <h4>PHẦN MỀM CỜ TƯỚNG PRO</h4>
       <p>Cờ Tướng · Cờ Úp · Engine · Auto · Book khai cuộc — thử miễn phí trước khi mua</p>
       <p>Liên hệ / chăm sóc khách hàng: <b>Zalo 0339.785.919</b> · <a href="https://zalo.me/0339785919" target="_blank" rel="noopener" style="color:var(--gold2)">zalo.me/0339785919</a></p>
+      <p style="margin-top:8px;display:flex;gap:14px;flex-wrap:wrap">
+        <a href="../khach.html" style="color:var(--gold2);font-weight:700">👤 Trang khách hàng</a>
+        <a href="../admin.html" style="color:#f0b54a;font-weight:700">🔒 Trang admin</a>
+      </p>
     </div>
   </div>
-  <p class="footer-note">Ảnh minh họa & mô tả được biên tập từ nguồn công khai (Pikafish, Xiangqi.com, Wikipedia, cộng đồng cờ tướng). Sản phẩm là gói phần mềm/dịch vụ hỗ trợ cờ tướng & cờ úp.</p>
+  <p class="footer-note">Ảnh minh họa & mô tả được biên tập từ nguồn công khai (Pikafish, Xiangqi.com, Wikipedia, cộng đồng cờ tướng). Sản phẩm là gói phần mềm/dịch vụ hỗ trợ cờ tướng & cờ úp. Engine web chơi theo luật cờ tướng/cờ úp chuẩn.</p>
 </div></footer>
 <div class="sticky-contact"><a class="btn btn-zalo" href="https://zalo.me/0339785919" target="_blank" rel="noopener">💬 NHẮN ZALO 0339.785.919 · Zalo</a><a class="btn btn-gold" href="tel:+84339785919">📞 GỌI 0339.785.919</a></div>
 <script>window.DEMO_CONFIG = {"demoMode": "browser", "demoUp": true, "defaultServer": "http://localhost:8080", "productName": "Phần Mềm Cờ Úp Trên Điện Thoại (Có Auto)", "slug": "android-up"};</script>

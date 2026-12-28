@@ -32,7 +32,9 @@ def header(prefix='', active=''):
         ('', 'Trang chủ', 'index.html'),
         ('sanpham', 'Sản phẩm', 'index.html#san-pham'),
         ('thu', 'Trang thử', 'index.html#trang-thu'),
+        ('khach', 'Khách hàng', 'khach.html'),
         ('lienhe', 'Liên hệ', 'index.html#lien-he'),
+        ('admin', 'Admin', 'admin.html'),
     ]
     links = ''.join(
         f'<a href="{prefix}{href}"{" class=\"act\"" if k == active else ""}>{label}</a>'
@@ -40,9 +42,11 @@ def header(prefix='', active=''):
     )
     return f'''<header class="topbar"><div class="wrap topbar-in">
   <a class="brand" href="{prefix}index.html"><img src="{prefix}{AVATAR}" alt="Avatar" class="brand-avatar">
-    <span>{e(SITE['name'])}<small>CỜ TƯỚNG · CỜ ÚP · ENGINE · AUTO</small></span></a>
+    <span>{e(SITE['name'])}<small>CỜ TƯỚNG · CỜ ÚP · ENGINE · AUTO · VIP</small></span></a>
   <nav class="nav">{links}</nav>
-  <a class="hotline-top" href="{ZALO}" target="_blank" rel="noopener">Zalo {HOTLINE}</a>
+  <div style="display:flex;gap:8px;align-items:center">
+    <a class="hotline-top" href="{ZALO}" target="_blank" rel="noopener">Zalo {HOTLINE}</a>
+  </div>
 </div></header>'''
 
 
@@ -54,9 +58,13 @@ def footer(prefix=''):
       <h4>{e(SITE['name'])}</h4>
       <p>{e(SITE['tagline'])}</p>
       <p>Liên hệ / chăm sóc khách hàng: <b>Zalo {HOTLINE}</b> · <a href="{ZALO}" target="_blank" rel="noopener" style="color:var(--gold2)">zalo.me/{ZALO_RAW}</a></p>
+      <p style="margin-top:8px;display:flex;gap:14px;flex-wrap:wrap">
+        <a href="{prefix}khach.html" style="color:var(--gold2);font-weight:700">👤 Trang khách hàng</a>
+        <a href="{prefix}admin.html" style="color:#f0b54a;font-weight:700">🔒 Trang admin</a>
+      </p>
     </div>
   </div>
-  <p class="footer-note">Ảnh minh họa & mô tả được biên tập từ nguồn công khai (Pikafish, Xiangqi.com, Wikipedia, cộng đồng cờ tướng). Sản phẩm là gói phần mềm/dịch vụ hỗ trợ cờ tướng & cờ úp.</p>
+  <p class="footer-note">Ảnh minh họa & mô tả được biên tập từ nguồn công khai (Pikafish, Xiangqi.com, Wikipedia, cộng đồng cờ tướng). Sản phẩm là gói phần mềm/dịch vụ hỗ trợ cờ tướng & cờ úp. Engine web chơi theo luật cờ tướng/cờ úp chuẩn.</p>
 </div></footer>
 <div class="sticky-contact">{zalo_link('NHẮN ZALO ' + HOTLINE)}{call_link('GỌI')}</div>'''
 
@@ -124,7 +132,8 @@ def index_page():
   <h1>Phần mềm <em>Cờ Tướng / Cờ Úp</em><br>thử trước — mua sau</h1>
   <p>{e(SITE['tagline'])}. Mỗi sản phẩm có <b>ảnh</b>, <b>mô tả chức năng rõ ràng</b>, bảng giá và <b>trang trải nghiệm web</b> riêng. Hỗ trợ cài đặt, cấu hình và chạy server tận tình qua Zalo.</p>
   <div class="btnrow">{zalo_link('NHẮN ZALO MUA NGAY')}{call_link('GỌI')}<a class="btn btn-ghost" href="#trang-thu">▶ Trải nghiệm bản web</a></div>
-  <div class="pills"><span class="pill">Có ảnh & mô tả rõ</span><span class="pill">Trang thử riêng từng phần mềm</span><span class="pill">Cờ ngửa & cờ úp</span><span class="pill">Hỗ trợ Zalo 1-1</span></div>
+  <div class="pills"><span class="pill">Có ảnh & mô tả rõ</span><span class="pill">Trang thử riêng từng phần mềm</span><span class="pill">Cờ ngửa & cờ úp chuẩn luật</span><span class="pill">Đổi skin bàn cờ</span><span class="pill">Hỗ trợ Zalo 1-1</span></div>
+  <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-ghost btn-sm" href="khach.html">👤 Trang khách hàng</a><a class="btn btn-ghost btn-sm" href="admin.html">🔒 Trang admin</a></div>
  </div>
  <div class="hero-img"><img src="assets/xiangqi-board.webp" alt="Bàn cờ tướng"></div>
 </div></section>
@@ -144,8 +153,17 @@ def index_page():
 </section>
 
 <section id="trang-thu">
- <div class="sec-head"><div><h2>Mỗi phần mềm đều có trang trải nghiệm</h2><p>Bản web thử ngay trong trình duyệt; bản Server/Termux gọi nước đi từ máy chủ của bạn (engine chạy trên điện thoại/PC, không chạy trên web).</p></div></div>
+ <div class="sec-head"><div><h2>Mỗi phần mềm đều có trang trải nghiệm</h2><p>Bản web thử ngay trong trình duyệt với engine đánh chuẩn (alpha-beta), đúng luật cờ tướng/cờ úp, đổi được nhiều skin bàn cờ. Bản Server/Termux gọi nước đi từ máy chủ của bạn.</p></div></div>
  <div class="feat">{demos}</div>
+ <div class="panel" style="margin-top:16px">
+  <h3>✨ Nâng cấp VIP trên web</h3>
+  <div class="feat" style="margin-top:10px">
+    <div class="feat-item"><h4>Engine đánh chuẩn</h4><p>Alpha-beta + đánh giá thế cờ (PST), cắt tỉa, sắp xếp nước đi. Chơi đúng luật, không đi sai nước.</p></div>
+    <div class="feat-item"><h4>Đúng luật cờ tướng & cờ úp</h4><p>Kiểm tra chiếu, chiếu hết, hết nước, chống tướng đối mặt. Cờ úp: quân úp đi theo vị trí gốc, lật khi đi/ăn.</p></div>
+    <div class="feat-item"><h4>Đổi nhiều skin bàn cờ</h4><p>Gỗ cổ điển, Xanh ngọc, Đen VIP, Trắng sáng, Đỏ gỗ — chọn ngay trong trang thử.</p></div>
+    <div class="feat-item"><h4>Tiện ích</h4><p>Gợi ý nước, lùi nước, lật bàn, kiểm tra chiếu, lịch sử nước đi, mức độ từ Dễ đến VIP.</p></div>
+  </div>
+ </div>
  <div class="cart-note" style="margin-top:16px">
   <b>Ghi chú:</b> Trang trải nghiệm web dùng để xem cách hoạt động (bàn cờ, luật, gợi ý nước). Bản mua chính thức được hỗ trợ cài đặt/cấu hình phù hợp máy và nhu cầu qua Zalo <b>{HOTLINE}</b>.
  </div>
@@ -298,18 +316,28 @@ def demo_page(p):
    <label class="lbl">Bạn cầm</label>
    <select id="player"><option value="r">Đỏ (đi trước)</option><option value="b">Đen</option></select>
    <div style="height:10px"></div>
-   <label class="lbl">Mức độ / độ sâu</label>
-   <select id="level"><option value="1">1 · Nhanh</option><option value="2" selected>2 · Cân bằng</option><option value="3">3 · Khai cuộc + sâu</option><option value="4">4 · Sâu nhất</option></select>
+   <label class="lbl">Mức độ</label>
+   <select id="level"><option value="1">1 · Dễ</option><option value="2">2 · Vừa</option><option value="3" selected>3 · Khó</option><option value="4">4 · Rất khó</option><option value="5">5 · VIP</option></select>
+   <div style="height:10px"></div>
+   <label class="lbl">Giao diện bàn cờ (skin)</label>
+   <select id="skin"><option value="go">Gỗ cổ điển</option><option value="xanh">Xanh ngọc</option><option value="den">Đen VIP</option><option value="trang">Trắng sáng</option><option value="do">Đỏ gỗ</option></select>
    <div style="height:10px"></div>
    <label class="lbl">Địa chỉ server (Termux / Windows Server)</label>
    <div class="row" style="flex-wrap:nowrap"><input type="text" id="serverUrl" placeholder="http://192.168.1.20:8080"><button class="btn btn-ghost btn-sm" id="btnRefresh">Kiểm tra</button></div>
    {uprow}
-   <div class="row" style="margin-top:10px"><button class="btn btn-ghost btn-sm" id="btnFallback">Chạy bằng trình duyệt</button></div>
+   <div class="row" style="margin-top:10px"><button class="btn btn-ghost btn-sm" id="btnFallback">Chạy bằng trình duyệt</button><button class="btn btn-ghost btn-sm" id="btnFlip">Lật bàn</button><button class="btn btn-ghost btn-sm" id="btnRules">Luật</button></div>
   </div>
   <div class="panel" style="margin:0"><h3>Lịch sử nước đi</h3><div class="moves" id="moves"></div><div class="hint" id="hint" style="margin-top:8px"></div></div>
  </div>
 </div>
 {server_help}
+<div class="panel" id="rulesBox" style="display:none;margin-top:14px">
+ <h3>Luật cờ tướng & cờ úp (tóm tắt chuẩn)</h3>
+ <div class="feat" style="margin-top:10px">
+  <div class="feat-item"><h4>Cờ tướng (cờ ngửa)</h4><p><b>Tướng/Soái:</b> đi ngang/dọc 1 ô trong cung, không được đối mặt trực tiếp với Tướng đối phương. <b>Sĩ:</b> đi chéo 1 ô trong cung. <b>Tượng:</b> đi chéo 2 ô, không qua sông, bị chặn mắt thì không đi được. <b>Mã:</b> đi chữ L, bị chặn chân thì không đi được. <b>Xe:</b> đi ngang/dọc tự do. <b>Pháo:</b> đi như Xe nhưng khi ăn phải nhảy qua đúng 1 quân (ngòi). <b>Tốt/Binh:</b> chưa qua sông đi thẳng 1 ô; qua sông được đi thẳng hoặc ngang 1 ô, không đi lùi. Thắng khi <b>chiếu hết</b> (đối phương không còn nước hợp lệ và đang bị chiếu) hoặc đối phương hết nước.</p></div>
+  <div class="feat-item"><h4>Cờ úp</h4><p>Trừ 2 Tướng, các quân còn lại được <b>úp ngẫu nhiên</b>. Quân úp di chuyển theo <b>luật của vị trí xuất phát ban đầu</b> của nó (ví dụ quân đang nằm ở vị trí Mã thì đi như Mã khi còn úp). Khi quân úp đi nước đầu tiên sẽ <b>lật mở</b> và từ đó đi theo đúng quân thật của nó. Quân úp bị ăn cũng bị lật. Tướng vẫn lộ từ đầu, đi trong cung và không đối mặt nhau.</p></div>
+ </div>
+</div>
 <div class="cart-note" style="margin-bottom:26px">
  <b>Mua / hỗ trợ cài đặt: Zalo {HOTLINE}</b> · Nhắn Zalo để được tư vấn gói phù hợp, hướng dẫn cài phần mềm, kết nối server và chỉnh cấu hình.
 </div>

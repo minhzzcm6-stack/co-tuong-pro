@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="vi"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Khách hàng · PHẦN MỀM CỜ TƯỚNG PRO</title>
+<meta name="description" content="Trang khách hàng: chọn sản phẩm, gửi yêu cầu tư vấn, nhận hỗ trợ Zalo">
+<link rel="icon" href="assets/avatar.svg">
+<link rel="stylesheet" href="css/style.css">
+<style>
+.k-card{background:var(--card,#141414);border:1px solid rgba(255,215,128,.15);border-radius:16px;padding:20px;margin:16px 0}
+.k-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.inp,.sel{width:100%;padding:11px 12px;border-radius:10px;border:1px solid rgba(255,215,128,.2);background:#111;color:#f5efe2;font-size:14px}
+.lbl{display:block;font-size:12px;color:#d8c9a8;margin:0 0 6px;font-weight:700}
+.small{font-size:12px;color:#b9b2a6}
+.order-item{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.order-item:last-child{border-bottom:none}
+.ok{color:#7ee2a8}
+</style>
+</head><body>
+<header class="topbar"><div class="wrap topbar-in">
+  <a class="brand" href="index.html"><img src="assets/avatar.svg" alt="Avatar" class="brand-avatar">
+    <span>PHẦN MỀM CỜ TƯỚNG PRO<small>KHÁCH HÀNG</small></span></a>
+  <nav class="nav"><a href="index.html">Trang chủ</a><a href="index.html#san-pham">Sản phẩm</a><a href="index.html#trang-thu">Trang thử</a><a href="khach.html" class="act">Khách hàng</a><a href="index.html#lien-he">Liên hệ</a></nav>
+  <a class="hotline-top" href="https://zalo.me/0339785919" target="_blank" rel="noopener">Zalo 0339.785.919</a>
+</div></header>
+<div class="wrap" style="padding-top:20px;padding-bottom:60px">
+  <div class="crumb"><a href="index.html">Trang chủ</a> › Khách hàng</div>
+  <div class="sec-head"><div><h2>👤 Trang khách hàng</h2><p>Chọn sản phẩm, gửi yêu cầu tư vấn, và nhận hỗ trợ nhanh qua Zalo. Đã mua rồi? Gửi mã/tên sản phẩm để được hỗ trợ cài đặt.</p></div></div>
+
+  <div class="k-grid">
+    <div class="k-card">
+      <h3>Gửi yêu cầu mua / tư vấn</h3>
+      <div style="height:10px"></div>
+      <label class="lbl">Tên của bạn</label>
+      <input id="name" class="inp" placeholder="Ví dụ: Anh Minh">
+      <div style="height:10px"></div>
+      <label class="lbl">Số điện thoại / Zalo</label>
+      <input id="contact" class="inp" placeholder="SĐT hoặc Zalo">
+      <div style="height:10px"></div>
+      <label class="lbl">Sản phẩm quan tâm</label>
+      <select id="product" class="sel">
+        <option value="Dragon AI">DRAGON AI</option>
+        <option value="Pengfei Chess">PENGFEI CHESS</option>
+        <option value="Shark Chess">SHARK CHESS</option>
+        <option value="Cờ Úp VIP">Cờ Úp VIP (ZenoJChess)</option>
+        <option value="Android Auto">Phần mềm Android Auto</option>
+        <option value="Android Cờ Úp">Android Cờ Úp</option>
+        <option value="Ethinker">Ethinker</option>
+        <option value="FlyfishXQ">FlyfishXQ</option>
+        <option value="Pikafish Server">Pikafish Server (Termux/Windows)</option>
+        <option value="Book khai cuộc">Book khai cuộc</option>
+        <option value="Dịch vụ cài đặt">Dịch vụ cài đặt từ xa</option>
+      </select>
+      <div style="height:10px"></div>
+      <label class="lbl">Ghi chú (máy đang dùng, nhu cầu)</label>
+      <input id="note" class="inp" placeholder="Ví dụ: muốn chơi cờ úp trên Android / muốn cài server Termux">
+      <div class="row" style="margin-top:14px">
+        <button class="btn btn-gold btn-sm" id="btnSend">Gửi yêu cầu</button>
+        <a class="btn btn-zalo btn-sm" id="btnZalo" href="https://zalo.me/0339785919" target="_blank" rel="noopener">💬 Nhắn Zalo ngay</a>
+      </div>
+      <p id="msg" class="small" style="margin-top:10px"></p>
+    </div>
+
+    <div class="k-card">
+      <h3>Đơn / yêu cầu đã gửi (trên máy này)</h3>
+      <div id="myOrders" class="small" style="margin-top:10px">Chưa có yêu cầu nào.</div>
+      <div style="margin-top:14px" class="small">
+        <p><b class="ok">Hỗ trợ nhanh:</b> sau khi gửi yêu cầu, bạn có thể nhắn Zalo để được phản hồi ngay.</p>
+        <p style="margin-top:6px">Hotline/Zalo: <a href="https://zalo.me/0339785919" target="_blank" rel="noopener" style="color:var(--gold2);font-weight:700">0339.785.919</a></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="k-card">
+    <h3>Tiện ích nhanh cho khách</h3>
+    <div class="row" style="margin-top:10px;flex-wrap:wrap">
+      <a class="btn btn-ghost btn-sm" href="index.html#san-pham">Xem sản phẩm</a>
+      <a class="btn btn-ghost btn-sm" href="thu/dragon-ai.html">Thử cờ tướng/cờ úp</a>
+      <a class="btn btn-ghost btn-sm" href="thu/pikafish-server.html">Thử bản server</a>
+      <a class="btn btn-ghost btn-sm" href="index.html#lien-he">Liên hệ hỗ trợ</a>
+    </div>
+  </div>
+</div>
+<footer><div class="wrap footer-in"><p class="footer-note">Trang khách hàng · Cờ Tướng Pro · Zalo 0339.785.919</p></div></footer>
+<script>
+const ORDERS_KEY='ctpro_orders';
+function getOrders(){ try { return JSON.parse(localStorage.getItem(ORDERS_KEY)||'[]'); } catch(e){ return []; } }
+function saveOrders(v){ localStorage.setItem(ORDERS_KEY, JSON.stringify(v)); }
+function render(){
+  const orders = getOrders();
+  const box = document.getElementById('myOrders');
+  if(!orders.length){ box.innerHTML='Chưa có yêu cầu nào.'; return; }
+  box.innerHTML = orders.slice().reverse().map(o=>`<div class="order-item">
+    <div><b>${o.product||''}</b> <span class="small">· ${o.time||''}</span></div>
+    <div class="small">${o.name||''} · ${o.contact||''}</div>
+    <div class="small">${o.note||''}</div>
+    <div class="small ok">Đã lưu yêu cầu — nhắn Zalo để xác nhận nhanh.</div>
+  </div>`).join('');
+}
+document.getElementById('btnSend').onclick = () => {
+  const name = document.getElementById('name').value.trim();
+  const contact = document.getElementById('contact').value.trim();
+  const product = document.getElementById('product').value;
+  const note = document.getElementById('note').value.trim();
+  if(!name || !contact){ document.getElementById('msg').innerHTML='<span style="color:#ff9b8e">Vui lòng nhập tên và số liên hệ.</span>'; return; }
+  const orders = getOrders();
+  orders.push({time:new Date().toLocaleString('vi-VN'), name, contact, product, note, status:'new'});
+  saveOrders(orders);
+  document.getElementById('msg').innerHTML='<span class="ok">Đã gửi yêu cầu! Bấm “Nhắn Zalo ngay” để được hỗ trợ nhanh.</span>';
+  const text = encodeURIComponent(`Xin chào, tôi là ${name} (${contact}). Tôi quan tâm: ${product}. Ghi chú: ${note||'không'}.`);
+  document.getElementById('btnZalo').href = 'https://zalo.me/0339785919';
+  // copy suggestion
+  window.__lastOrderText = `Xin chào, tôi là ${name} (${contact}). Tôi quan tâm: ${product}. Ghi chú: ${note||'không'}.`;
+  render();
+};
+render();
+</script>
+</body></html>
