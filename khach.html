@@ -19,7 +19,7 @@
 <header class="topbar"><div class="wrap topbar-in">
   <a class="brand" href="index.html"><img src="assets/avatar.svg" alt="Avatar" class="brand-avatar">
     <span>PHẦN MỀM CỜ TƯỚNG PRO<small>KHÁCH HÀNG</small></span></a>
-  <nav class="nav"><a href="index.html">Trang chủ</a><a href="index.html#san-pham">Sản phẩm</a><a href="index.html#trang-thu">Trang thử</a><a href="khach.html" class="act">Khách hàng</a><a href="index.html#lien-he">Liên hệ</a></nav>
+  <nav class="nav"><a href="index.html">Trang chủ</a><a href="index.html#san-pham">Sản phẩm</a><a href="index.html#trang-thu">Trang thử</a><a href="index.html#github">GitHub</a><a href="khach.html" class="act">Khách hàng</a><a href="index.html#lien-he">Liên hệ</a></nav>
   <a class="hotline-top" href="https://zalo.me/0339785919" target="_blank" rel="noopener">Zalo 0339.785.919</a>
 </div></header>
 <div class="wrap" style="padding-top:20px;padding-bottom:60px">
@@ -53,6 +53,17 @@
       <div style="height:10px"></div>
       <label class="lbl">Ghi chú (máy đang dùng, nhu cầu)</label>
       <input id="note" class="inp" placeholder="Ví dụ: muốn chơi cờ úp trên Android / muốn cài server Termux">
+      <div style="height:10px"></div>
+      <div class="captcha-box" id="captchaBox">
+        <label class="lbl">Xác nhận chống bot (captcha)</label>
+        <div class="captcha-row">
+          <span class="captcha-q" id="capQ"></span>
+          <input id="capA" class="inp captcha-inp" placeholder="Nhập kết quả" inputmode="numeric" autocomplete="off">
+          <button type="button" class="btn btn-ghost btn-sm" id="capRefresh" title="Đổi câu hỏi">↻</button>
+        </div>
+        <input id="website" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="small" style="margin-top:6px;color:#b9b2a6">Nhập đúng kết quả để gửi (chống bot/spam).</div>
+      </div>
       <div class="row" style="margin-top:14px">
         <button class="btn btn-gold btn-sm" id="btnSend">Gửi yêu cầu</button>
         <a class="btn btn-zalo btn-sm" id="btnZalo" href="https://zalo.me/0339785919" target="_blank" rel="noopener">💬 Nhắn Zalo ngay</a>
@@ -83,6 +94,8 @@
 <footer><div class="wrap footer-in"><p class="footer-note">Trang khách hàng · Cờ Tướng Pro · Zalo 0339.785.919</p></div></footer>
 <script>
 const ORDERS_KEY='ctpro_orders';
+let capAns=0;
+function newCaptcha(){ const a=2+Math.floor(Math.random()*9); const b=1+Math.floor(Math.random()*9); capAns=a+b; document.getElementById('capQ').textContent = `🛡️ ${a} + ${b} = ?`; document.getElementById('capA').value=''; }
 function getOrders(){ try { return JSON.parse(localStorage.getItem(ORDERS_KEY)||'[]'); } catch(e){ return []; } }
 function saveOrders(v){ localStorage.setItem(ORDERS_KEY, JSON.stringify(v)); }
 function render(){
@@ -101,7 +114,11 @@ document.getElementById('btnSend').onclick = () => {
   const contact = document.getElementById('contact').value.trim();
   const product = document.getElementById('product').value;
   const note = document.getElementById('note').value.trim();
+  const hp = document.getElementById('website').value.trim();
+  const cap = (document.getElementById('capA').value||'').trim();
+  if(hp){ return; }
   if(!name || !contact){ document.getElementById('msg').innerHTML='<span style="color:#ff9b8e">Vui lòng nhập tên và số liên hệ.</span>'; return; }
+  if(String(cap) !== String(capAns)){ document.getElementById('msg').innerHTML='<span style="color:#ff9b8e">Captcha chưa đúng. Vui lòng nhập lại kết quả phép tính.</span>'; newCaptcha(); return; }
   const orders = getOrders();
   orders.push({time:new Date().toLocaleString('vi-VN'), name, contact, product, note, status:'new'});
   saveOrders(orders);
@@ -112,6 +129,8 @@ document.getElementById('btnSend').onclick = () => {
   window.__lastOrderText = `Xin chào, tôi là ${name} (${contact}). Tôi quan tâm: ${product}. Ghi chú: ${note||'không'}.`;
   render();
 };
+document.getElementById('capRefresh').onclick = newCaptcha;
+newCaptcha();
 render();
 </script>
 </body></html>

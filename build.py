@@ -14,6 +14,63 @@ TEL = SITE['tel']
 AVATAR = SITE.get('avatar', 'assets/avatar.svg')
 ZALO_RAW = SITE.get('zalo_raw', HOTLINE.replace('.', ''))
 
+GITHUB_SOFTWARE = [
+    {
+        'name': 'Pikafish',
+        'tag': 'Cờ Tướng · Engine mạnh nhất',
+        'desc': 'Engine cờ tướng UCI mã nguồn mở mạnh hàng đầu (fork từ Stockfish), hỗ trợ NNUE. Dùng được cho phân tích, chơi thử và làm server nước đi.',
+        'url': 'https://github.com/official-pikafish/Pikafish',
+        'image': 'assets/gh/pikafish.png',
+        'stars': '⭐ 2.3k+',
+        'kind': 'Engine'
+    },
+    {
+        'name': 'Fairy-Stockfish',
+        'tag': 'Cờ Tướng · Cờ Úp / Biến thể',
+        'desc': 'Engine đa biến thể (xiangqi, dark xiangqi và nhiều biến thể). Rất phù hợp để nghiên cứu cờ úp/biến thể và tích hợp vào tool.',
+        'url': 'https://github.com/fairy-stockfish/Fairy-Stockfish',
+        'image': 'assets/gh/fairy-stockfish.png',
+        'stars': '⭐ 1k+',
+        'kind': 'Engine biến thể'
+    },
+    {
+        'name': 'Pikafish Web (WASM)',
+        'tag': 'Cờ Tướng · Chạy trên web',
+        'desc': 'Bản Pikafish chạy ngay trong trình duyệt bằng WebAssembly — ý tưởng hay để làm trang thử cờ tướng online không cần cài.',
+        'url': 'https://github.com/brianhliou/pikafish-wasm',
+        'image': 'assets/gh/pikafish-wasm.png',
+        'stars': '⭐ 5+',
+        'kind': 'Web/WASM'
+    },
+    {
+        'name': 'Wukong Xiangqi',
+        'tag': 'Cờ Tướng · Engine học tập',
+        'desc': 'Engine cờ tướng mã nguồn mở kiểu didactic, phù hợp để học cách viết engine/AI cờ tướng từ cơ bản.',
+        'url': 'https://github.com/maksimKorzh/wukong-xiangqi',
+        'image': 'assets/gh/wukong.png',
+        'stars': '⭐ 48+',
+        'kind': 'Engine'
+    },
+    {
+        'name': 'AlphaBing',
+        'tag': 'Cờ Tướng · AI/NN',
+        'desc': 'Dự án xiangqi engine dùng self-play + neural MCTS, hướng nghiên cứu AI hiện đại cho cờ tướng.',
+        'url': 'https://github.com/Simuschlatz/AlphaBing',
+        'image': 'assets/gh/alphabing.png',
+        'stars': '⭐ 16+',
+        'kind': 'AI Research'
+    },
+    {
+        'name': 'ChessQ (GUI)',
+        'tag': 'Cờ Tướng · GUI',
+        'desc': 'Giao diện cờ tướng (Chinese Chess GUI) bằng Python/PyQt — tham khảo để làm app/GUI chơi cờ tướng.',
+        'url': 'https://github.com/walker8088/ChessQ',
+        'image': 'assets/gh/chessq.png',
+        'stars': '⭐ 42+',
+        'kind': 'GUI'
+    },
+]
+
 
 def e(s):
     return html.escape(str(s), quote=True)
@@ -32,9 +89,9 @@ def header(prefix='', active=''):
         ('', 'Trang chủ', 'index.html'),
         ('sanpham', 'Sản phẩm', 'index.html#san-pham'),
         ('thu', 'Trang thử', 'index.html#trang-thu'),
+        ('github', 'GitHub', 'index.html#github'),
         ('khach', 'Khách hàng', 'khach.html'),
         ('lienhe', 'Liên hệ', 'index.html#lien-he'),
-        ('admin', 'Admin', 'admin.html'),
     ]
     links = ''.join(
         f'<a href="{prefix}{href}"{" class=\"act\"" if k == active else ""}>{label}</a>'
@@ -114,6 +171,19 @@ def index_page():
         + f'<a href="thu/{p["slug"]}.html" style="color:var(--gold2);font-weight:700">Mở trang thử →</a></p></div>'
         for p in PRODUCTS
     )
+    gh_cards = ''.join(
+        f'''<article class="card gh-card">
+  <div class="card-img"><a href="{e(g['url'])}" target="_blank" rel="noopener"><img src="{e(g['image'])}" alt="{e(g['name'])}" loading="lazy"></a>
+    <span class="card-badge">{e(g['kind'])}</span></div>
+  <div class="card-body">
+    <div class="card-brand">GITHUB · {e(g['tag'])}</div>
+    <h3 class="card-title"><a href="{e(g['url'])}" target="_blank" rel="noopener">{e(g['name'])}</a></h3>
+    <p class="card-short">{e(g['desc'])}</p>
+    <div class="gh-meta"><span>{e(g['stars'])}</span><span>Mã nguồn mở</span><span>Cờ tướng / cờ úp</span></div>
+  </div>
+  <div class="card-actions"><a class="btn btn-ghost btn-sm" href="{e(g['url'])}" target="_blank" rel="noopener">Xem GitHub</a><a class="btn btn-zalo btn-sm" href="{ZALO}" target="_blank" rel="noopener">💬 Hỏi mua/cài</a></div>
+</article>''' for g in GITHUB_SOFTWARE
+    )
     sources = ''.join(
         f'<a class="src" href="{e(s["url"])}" target="_blank" rel="noopener">'
         f'<img src="{e(s["image"])}" alt="{e(s["name"])}" loading="lazy">'
@@ -169,8 +239,17 @@ def index_page():
  </div>
 </section>
 
+
+<section id="github" class="section-soft">
+ <div class="sec-head"><div><h2>Kho phần mềm Cờ Tướng / Cờ Úp (GitHub)</h2><p>Sưu tầm từ các dự án mã nguồn mở nổi bật trên GitHub: engine cờ tướng, cờ úp/biến thể, GUI và bản chạy web. Có ảnh, mô tả rõ ràng và link nguồn.</p></div>
+  <div style="color:var(--gold2);font-weight:700">6 dự án</div></div>
+ <div class="grid">{gh_cards}</div>
+ <div class="cart-note" style="margin-top:18px">
+  <b>Muốn mình cài sẵn / build / đóng gói theo nhu cầu?</b> Nhắn Zalo <b>{HOTLINE}</b> — hỗ trợ cài Pikafish, Fairy-Stockfish (cờ úp/biến thể), GUI, server Termux/Windows.
+ </div>
+</section>
 <section id="lien-he" class="contact-section">
- <div class="sec-head"><div><h2>Liên hệ & chăm sóc khách hàng</h2><p>Tư vấn đúng nhu cầu, hỗ trợ cài đặt và kiểm tra chạy thực tế trước khi bàn giao.</p></div></div>
+ <div class="sec-head"><div><h2>Liên hệ & chăm sóc khách hàng</h2><p>Tư vấn đúng nhu cầu, hỗ trợ cài đặt và kiểm tra chạy thực tế trước khi bàn giao. Form liên hệ có <b>captcha chống bot</b>.</p></div></div>
  <div class="contact-card">
    <img src="{AVATAR}" alt="Ảnh đại diện" class="contact-avatar">
    <div class="contact-body">
@@ -182,6 +261,7 @@ def index_page():
        <div>✅ Có trang trải nghiệm bản web</div>
        <div>✅ Hỗ trợ cài đặt / cấu hình từ xa</div>
        <div>✅ Tư vấn chọn gói theo nhu cầu</div>
+       <div>✅ Có captcha chống bot khi gửi yêu cầu</div>
      </div>
      <div class="btnrow" style="margin-top:16px">{zalo_link('NHẮN ZALO ' + HOTLINE)}{call_link('GỌI')}</div>
    </div>

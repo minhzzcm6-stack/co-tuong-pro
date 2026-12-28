@@ -23,7 +23,7 @@
 <header class="topbar"><div class="wrap topbar-in">
   <a class="brand" href="index.html"><img src="assets/avatar.svg" alt="Avatar" class="brand-avatar">
     <span>PHẦN MỀM CỜ TƯỚNG PRO<small>ADMIN CONTROL</small></span></a>
-  <nav class="nav"><a href="index.html">Trang chủ</a><a href="khach.html">Khách hàng</a><a href="admin.html" class="act">Admin</a></nav>
+  <nav class="nav"><a href="index.html">Trang chủ</a><a href="index.html#github">GitHub</a><a href="khach.html">Khách hàng</a><a href="admin.html" class="act">Admin</a></nav>
   <a class="hotline-top" href="https://zalo.me/0339785919" target="_blank" rel="noopener">Zalo 0339.785.919</a>
 </div></header>
 <div class="wrap" style="padding-top:20px;padding-bottom:60px">
@@ -33,10 +33,18 @@
   <div id="loginBox" class="admin-card">
     <h3>Đăng nhập Admin</h3>
     <p class="small" style="margin:8px 0 12px">Nhập mã PIN admin để vào trang quản trị. Mã mặc định: <b>1234</b> (hãy đổi sau khi vào).</p>
-    <div class="row2" style="max-width:420px">
+    <div class="row2" style="max-width:520px">
       <input id="pin" class="inp" type="password" placeholder="Nhập mã PIN">
-      <button class="btn btn-gold btn-sm" id="btnLogin">Vào Admin</button>
+      <div class="captcha-row">
+        <span class="captcha-q" id="capQ"></span>
+        <input id="capA" class="inp captcha-inp" placeholder="Kết quả" inputmode="numeric" autocomplete="off" style="max-width:120px">
+        <button type="button" class="btn btn-ghost btn-sm" id="capRefresh">↻</button>
+      </div>
     </div>
+    <div style="height:10px"></div>
+    <input id="website" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button class="btn btn-gold btn-sm" id="btnLogin">Vào Admin</button>
+    <p class="small" style="margin-top:8px;color:#b9b2a6">Có lớp chống bot (captcha) để hạn chế dò PIN tự động.</p>
     <p id="loginMsg" class="small" style="margin-top:10px;color:#ff9b8e"></p>
   </div>
 
@@ -85,6 +93,7 @@
 <script>
 const PIN_KEY='ctpro_admin_pin';
 const ORDERS_KEY='ctpro_orders';
+let capAns=0; function newCaptcha(){ const a=2+Math.floor(Math.random()*9); const b=1+Math.floor(Math.random()*9); capAns=a+b; document.getElementById('capQ').textContent=`🛡️ ${a} + ${b} = ?`; document.getElementById('capA').value=''; }
 function getPin(){ return localStorage.getItem(PIN_KEY) || '1234'; }
 function getOrders(){ try { return JSON.parse(localStorage.getItem(ORDERS_KEY)||'[]'); } catch(e){ return []; } }
 function renderOrders(){
@@ -105,10 +114,16 @@ function showApp(){
 }
 document.getElementById('btnLogin').onclick = () => {
   const v = document.getElementById('pin').value;
+  const hp = document.getElementById('website').value.trim();
+  const cap = (document.getElementById('capA').value||'').trim();
+  if(hp) return;
+  if(String(cap) !== String(capAns)){ document.getElementById('loginMsg').textContent = 'Captcha chưa đúng.'; newCaptcha(); return; }
   if(v === getPin()) showApp();
-  else document.getElementById('loginMsg').textContent = 'Sai PIN.';
+  else { document.getElementById('loginMsg').textContent = 'Sai PIN.'; newCaptcha(); }
 };
 document.getElementById('pin').addEventListener('keydown', e=>{ if(e.key==='Enter') document.getElementById('btnLogin').click(); });
+document.getElementById('capRefresh').onclick = newCaptcha;
+newCaptcha();
 document.getElementById('savePin').onclick = () => {
   const v = document.getElementById('newPin').value.trim();
   if(v.length < 4){ alert('PIN tối thiểu 4 ký tự'); return; }
