@@ -1,0 +1,774 @@
+{
+  "site": {
+    "name": "PHẦN MỀM CỜ TƯỚNG PRO",
+    "tagline": "Cờ Tướng · Cờ Úp · Engine · Auto · Book khai cuộc — thử miễn phí trước khi mua",
+    "hotline": "0339.785.919",
+    "zalo": "https://zalo.me/0339785919",
+    "tel": "tel:+84339785919",
+    "default_server": "http://localhost:8080",
+    "avatar": "assets/avatar.svg",
+    "zalo_raw": "0339785919"
+  },
+  "products": [
+    {
+      "slug": "dragon-ai",
+      "brand": "DRAGON AI",
+      "badge": "Vĩnh Viễn · Bán Chạy",
+      "name": "DRAGON AI Auto Mọi App Cờ Tướng (Chơi Được Cờ Ngửa Và Cờ Úp)",
+      "price": "50.000đ – 150.000đ",
+      "image": "assets/xiangqi-board.webp",
+      "short": "Giải pháp all-in-one cho cả cờ ngửa truyền thống lẫn cờ úp trực tuyến: tự nhận diện bàn cờ, gợi ý nước đi và tự đánh trên hầu hết app cờ tướng.",
+      "for_whom": [
+        "Người chơi cờ úp online muốn có thuật toán mở quân xác suất cao",
+        "Người chơi nhiều app (ZingPlay, Ziga, Thiên Thiên Tượng Kỳ, Kỳ Vương, CXK) không muốn cài nhiều phần mềm",
+        "Người muốn vừa tự luyện vừa nhờ AI phân tích thế trận theo thời gian thực"
+      ],
+      "features": [
+        {
+          "title": "Chơi được cả Cờ Ngửa & Cờ Úp",
+          "detail": "Một bản quyền dùng cho hai thể loại; riêng phần cờ úp dùng thuật toán xác suất mở quân và tính toán thế trận đa tầng."
+        },
+        {
+          "title": "Auto mọi app cờ trên Windows",
+          "detail": "Tự nhận diện khay quân và tự đi trên ZingPlay, Ziga, Thiên Thiên Tượng Kỳ, Kỳ Vương, CXK… không cần thao tác tay."
+        },
+        {
+          "title": "Phân tích điểm số thế trận",
+          "detail": "Hiển thị đánh giá ưu/thế, sâu tìm kiếm và gợi ý nước đi tối ưu ngay khi bàn cờ thay đổi."
+        },
+        {
+          "title": "Bản Web chạy đa thiết bị",
+          "detail": "Gói Web tích hợp mở trực tiếp trên trình duyệt, dùng được trên Windows, macOS, Android và iOS."
+        },
+        {
+          "title": "Cờ Úp điện thoại có Auto",
+          "detail": "Gói 5 tự nhận diện khay quân trên màn hình điện thoại và tự đánh trực tiếp, không cần PC."
+        },
+        {
+          "title": "Cập nhật nhận diện app mới",
+          "detail": "Khi app cờ đổi giao diện, được cập nhật mô hình nhận diện qua Zalo hỗ trợ."
+        },
+        {
+          "title": "Hỗ trợ cài đặt & dùng thử từ xa",
+          "detail": "Nhắn Zalo 0339.785.919 để được hướng dẫn từng bước trên máy của bạn."
+        }
+      ],
+      "packages": [
+        {
+          "name": "Gói Cờ Úp Cơ Bản",
+          "price": "50.000đ",
+          "detail": "Giao diện cờ úp tiêu chuẩn, phân tích nước đi chính xác."
+        },
+        {
+          "name": "Gói 1: Cờ Ngửa",
+          "price": "100.000đ",
+          "detail": "Chuyên dụng cho cờ tướng truyền thống."
+        },
+        {
+          "name": "Gói 2: Cờ Úp VIP",
+          "price": "100.000đ",
+          "detail": "Chuyên dụng cho cờ úp đỉnh cao VIP."
+        },
+        {
+          "name": "Gói 3: App Tích Hợp",
+          "price": "150.000đ",
+          "detail": "Ứng dụng tích hợp chơi cả Cờ Ngửa & Cờ Úp."
+        },
+        {
+          "name": "Gói 4: Web Tích Hợp",
+          "price": "100.000đ",
+          "detail": "Bản Web Ngửa & Úp, dùng both PC và điện thoại."
+        },
+        {
+          "name": "Gói 5: Cờ Úp Điện Thoại (Có Auto)",
+          "price": "150.000đ",
+          "detail": "Tự nhận diện khay quân & tự đánh trên Android."
+        }
+      ],
+      "specs": {
+        "Nền tảng": "Windows 7/10/11, Web, Android (tùy gói)",
+        "Bản quyền": "Vĩnh viễn, kích hoạt theo máy",
+        "Hỗ trợ": "Zalo / Hotline 0339.785.919"
+      },
+      "demo_mode": "browser",
+      "demo_up": true,
+      "source": {
+        "name": "Pikafish Wiki · Cờ tướng & AI",
+        "url": "https://www.pikafish.com/wiki/zh-cn/"
+      }
+    },
+    {
+      "slug": "pengfei-chess",
+      "brand": "PENGFEI CHESS",
+      "badge": "Vĩnh Viễn",
+      "name": "PENGFEI CHESS Auto Mọi App Cờ Tướng",
+      "price": "50.000đ – 200.000đ",
+      "image": "assets/xiangqi-what.webp",
+      "short": "GUI + engine tối ưu cho người chơi muốn tự động hóa nhanh, ổn định trên nhiều app cờ tướng và dễ cấu hình theo từng thế trận.",
+      "for_whom": [
+        "Người chơi giải trí muốn auto ổn định, ít lỗi khi bàn cờ thay đổi nhanh",
+        "Người muốn tùy chỉnh mức độ khó/thời gian suy nghĩ theo từng ván",
+        "Người cần giao diện trực quan để vừa xem gợi ý vừa tự đánh"
+      ],
+      "features": [
+        {
+          "title": "Tự động nhận diện & đi quân",
+          "detail": "Đọc vị trí quân trên bàn cờ của app và thực hiện nước đi tương ứng mượt mà."
+        },
+        {
+          "title": "Nhiều mức độ suy nghĩ",
+          "detail": "Chọn nhanh / cân bằng / sâu tùy thời gian đồng hồ của ván đấu."
+        },
+        {
+          "title": "Gợi ý nước đi & đánh giá ván",
+          "detail": "Hiển thị nước đề xuất, điểm thế trận và lịch sử nước đi để复盘 lại ván."
+        },
+        {
+          "title": "Tương thích nhiều app phổ biến",
+          "detail": "Hỗ trợ các app cờ tướng thông dụng trên Windows, cập nhật cấu hình nhận diện định kỳ."
+        },
+        {
+          "title": "Gói nâng cao cho cao thủ",
+          "detail": "Mở khóa thêm tùy chọn sâu tìm kiếm, kho khai cuộc và tự chơi nhiều bàn liên tiếp."
+        },
+        {
+          "title": "Hỗ trợ thiết lập từ xa",
+          "detail": "Kết bạn Zalo để được cài đặt, chỉnh độ nhạy nhận diện theo máy của bạn."
+        }
+      ],
+      "packages": [
+        {
+          "name": "Bản Cơ Bản",
+          "price": "50.000đ",
+          "detail": "Auto cơ bản trên các app thông dụng."
+        },
+        {
+          "name": "Bản Pro",
+          "price": "100.000đ",
+          "detail": "Thêm phân tích thế trận & tùy chỉnh độ khó."
+        },
+        {
+          "name": "Bản VIP Full",
+          "price": "200.000đ",
+          "detail": "Full tính năng, kho khai cuộc và ưu tiên cập nhật."
+        }
+      ],
+      "specs": {
+        "Nền tảng": "Windows 7/10/11",
+        "Bản quyền": "Vĩnh viễn",
+        "Hỗ trợ": "Zalo / Hotline 0339.785.919"
+      },
+      "demo_mode": "browser",
+      "demo_up": false,
+      "source": {
+        "name": "Xiangqi.com · Cộng đồng cờ tướng",
+        "url": "https://www.xiangqi.com/vn/"
+      }
+    },
+    {
+      "slug": "shark-chess",
+      "brand": "SHARK CHESS",
+      "badge": "Vĩnh Viễn",
+      "name": "Shark Chess Auto Mọi App Cờ Tướng",
+      "price": "100.000đ",
+      "image": "assets/wiki-board.png",
+      "short": "Engine tấn công mạnh, phản ứng nhanh cho các ván cờ nhanh (blitz) và môi trường auto trên mọi app cờ tướng.",
+      "for_whom": [
+        "Người chơi ván nhanh, cần nước đi quyết đoán trong vài giây",
+        "Người thích phong cách tấn công, săn bắt quân và tạo thế công",
+        "Người cần bản quyền một lần, không gia hạn"
+      ],
+      "features": [
+        {
+          "title": "Tốc độ phản hồi cao",
+          "detail": "Tối ưu cho ván nhanh, hạn chế tối đa độ trễ giữa lúc nhận diện bàn và lúc đi quân."
+        },
+        {
+          "title": "Ưu tiên thế công & chiếu",
+          "detail": "Hàm đánh giá thiên về tấn công tướng, phối hợp pháo – mã – xe."
+        },
+        {
+          "title": "Auto mọi app cờ",
+          "detail": "Tự đọc bàn cờ và tự thực hiện nước đi, hỗ trợ nhiều giao diện app phổ biến."
+        },
+        {
+          "title": "Bảng phân tích nước đi",
+          "detail": "Xem điểm số và biến chính để học cách engine chọn nước."
+        },
+        {
+          "title": "Chạy ổn định nhiều bàn liên tiếp",
+          "detail": "Phù hợp chơi giải, đánh chuỗi ván mà không cần giám sát liên tục."
+        },
+        {
+          "title": "Hỗ trợ cài đặt 1-1",
+          "detail": "Hướng dẫn qua Zalo 0339.785.919, kể cả máy cấu hình yếu."
+        }
+      ],
+      "packages": [
+        {
+          "name": "Bản Quyền Vĩnh Viễn",
+          "price": "100.000đ",
+          "detail": "Đầy đủ tính năng Auto + phân tích, dùng trọn đời."
+        }
+      ],
+      "specs": {
+        "Nền tảng": "Windows 7/10/11",
+        "Bản quyền": "Vĩnh viễn",
+        "Hỗ trợ": "Zalo / Hotline 0339.785.919"
+      },
+      "demo_mode": "browser",
+      "demo_up": false,
+      "source": {
+        "name": "Pikafish · Bảng xếp hạng engine",
+        "url": "https://www.pikafish.com/wiki/faq/vs-commercial-engines.html"
+      }
+    },
+    {
+      "slug": "zenojchess-up",
+      "brand": "CỜ ÚP VIP",
+      "badge": "Vĩnh Viễn · Cờ Úp",
+      "name": "Engine ZenoJChess Cờ Úp (Chuyên Cho GUI Vô Cực Tượng Kỳ)",
+      "price": "200.000đ",
+      "image": "assets/xiangqi-world.webp",
+      "short": "Engine chuyên trị cờ úp, tối ưu riêng cho giao diện Vô Cực Tượng Kỳ: tính xác suất quân úp, gợi ý mở quân và phân tích thế trận kín.",
+      "for_whom": [
+        "Người chơi cờ úp nghiêm túc trên Vô Cực Tượng Kỳ",
+        "Người cần engine chuyên sâu thay vì auto đơn thuần",
+        "Người muốn nâng cao tỷ lệ thắng ở các bàn cờ úp có thông tin không đầy đủ"
+      ],
+      "features": [
+        {
+          "title": "Thuật toán xác suất quân úp",
+          "detail": "Ước tính phân bố quân chưa lộ và chọn nước mở có kỳ vọng cao nhất."
+        },
+        {
+          "title": "Tối ưu cho Vô Cực Tượng Kỳ",
+          "detail": "Kết nối trực tiếp GUI Vô Cực Tượng Kỳ, không cần cấu hình phức tạp."
+        },
+        {
+          "title": "Phân tích thế trận đa tầng",
+          "detail": "Tính toán nhiều phương án mở quân, hạn chế bẫy và nước mạo hiểm."
+        },
+        {
+          "title": "Gợi ý phòng thủ & phản công",
+          "detail": "Chỉ ra nước nên chặn, quân nên bảo vệ và thời điểm nên đổi quân."
+        },
+        {
+          "title": "Hỗ trợ cờ úp trên điện thoại",
+          "detail": "Có thể kết hợp gói Cờ Úp Android để auto trên màn hình di động."
+        },
+        {
+          "title": "Hỗ trợ kích hoạt & cấu hình",
+          "detail": "Nhắn Zalo để được hỗ trợ nạp engine vào GUI đúng phiên bản."
+        }
+      ],
+      "packages": [
+        {
+          "name": "Engine ZenoJChess Cờ Úp",
+          "price": "200.000đ",
+          "detail": "Bản quyền vĩnh viễn, dùng cho GUI Vô Cực Tượng Kỳ."
+        }
+      ],
+      "specs": {
+        "Nền tảng": "Windows + GUI Vô Cực Tượng Kỳ",
+        "Bản quyền": "Vĩnh viễn",
+        "Hỗ trợ": "Zalo / Hotline 0339.785.919"
+      },
+      "demo_mode": "browser",
+      "demo_up": true,
+      "source": {
+        "name": "Đông萍象棋网 · Diễn đàn & cơ sở dữ liệu",
+        "url": "https://dpxq.com/"
+      }
+    },
+    {
+      "slug": "android-auto",
+      "brand": "ĐIỆN THOẠI",
+      "badge": "Vĩnh Viễn · Android",
+      "name": "Phần Mềm Cờ Tướng Điện Thoại Auto Mọi App Cờ (Android)",
+      "price": "50.000đ",
+      "image": "assets/xiangqi-player.webp",
+      "short": "Giải pháp auto chạy ngay trên điện thoại Android: nhận diện khay quân, gợi ý và tự đánh không cần bật máy tính.",
+      "for_whom": [
+        "Người chơi cờ trên điện thoại, không có máy tính bên cạnh",
+        "Người muốn đánh nhanh trên ZingPlay / Thiên Thiên / Ziga bằng Android",
+        "Người cần phần mềm nhẹ, cài đơn giản, hỗ trợ qua Zalo"
+      ],
+      "features": [
+        {
+          "title": "Nhận diện khay quân trên Android",
+          "detail": "Tự đọc bàn cờ trực tiếp trên màn hình điện thoại, tự động đi quân."
+        },
+        {
+          "title": "Không cần root máy",
+          "detail": "Cấp quyền theo hướng dẫn, tương thích nhiều máy Android phổ thông."
+        },
+        {
+          "title": "Hỗ trợ nhiều app cờ",
+          "detail": "Dùng được trên các app cờ tướng phổ biến tại Việt Nam."
+        },
+        {
+          "title": "Chế độ gợi ý",
+          "detail": "Chỉ hiện nước đi đề xuất để bạn tự bấm, hoặc bật Auto toàn phần."
+        },
+        {
+          "title": "Tối ưu pin & nhiệt độ",
+          "detail": "Ẩn nhận diện khi tắt màn hình, hạn chế hao pin khi chơi lâu."
+        },
+        {
+          "title": "Hướng dẫn cài đặt trực tiếp",
+          "detail": "Hỗ trợ cài và chỉnh độ nhạy qua Zalo 0339.785.919."
+        }
+      ],
+      "packages": [
+        {
+          "name": "Bản Android Auto",
+          "price": "50.000đ",
+          "detail": "Bản quyền vĩnh viễn cho 1 thiết bị."
+        }
+      ],
+      "specs": {
+        "Nền tảng": "Android 8 trở lên",
+        "Bản quyền": "Vĩnh viễn theo thiết bị",
+        "Hỗ trợ": "Zalo / Hotline 0339.785.919"
+      },
+      "demo_mode": "browser",
+      "demo_up": false,
+      "source": {
+        "name": "Xiangqi.com · Ứng dụng Cờ Tướng",
+        "url": "https://www.xiangqi.com/vn/"
+      }
+    },
+    {
+      "slug": "android-up",
+      "brand": "ĐIỆN THOẠI | CỜ ÚP",
+      "badge": "Vĩnh Viễn · Cờ Úp",
+      "name": "Phần Mềm Cờ Úp Trên Điện Thoại (Có Auto)",
+      "price": "50.000đ – 150.000đ",
+      "image": "assets/xiangqi-video.webp",
+      "short": "Cờ úp tự nhận diện khay quân và tự đánh ngay trên Android, có bản gợi ý cho người muốn tự tay mở quân.",
+      "for_whom": [
+        "Người chơi cờ úp trên điện thoại muốn có trợ lý mở quân",
+        "Người thích tự bấm nhưng cần gợi ý xác suất",
+        "Người cần bản Auto toàn phần cho ván cờ úp nhanh"
+      ],
+      "features": [
+        {
+          "title": "Tự nhận diện quân úp & quân lộ",
+          "detail": "Phân biệt quân chưa mở và quân đã lộ trên màn hình app cờ."
+        },
+        {
+          "title": "Gợi ý mở quân theo xác suất",
+          "detail": "Ưu tiên nước mở ít rủi ro, tận dụng thông tin quân đã lộ."
+        },
+        {
+          "title": "Auto đánh hoặc gợi ý",
+          "detail": "Chọn tự bấm theo gợi ý hoặc để phần mềm tự thực hiện."
+        },
+        {
+          "title": "Tối ưu cho màn hình nhỏ",
+          "detail": "Giao diện gọn, không che bàn cờ, hỗ trợ điện thoại tỷ lệ dài."
+        },
+        {
+          "title": "Chạy cùng engine cờ úp VIP",
+          "detail": "Có thể nối với ZenoJChess / Dragon AI để tăng sâu phân tích."
+        },
+        {
+          "title": "Hỗ trợ cấu hình từ xa",
+          "detail": "Nhắn Zalo để được chỉnh khung nhận diện theo đúng app bạn chơi."
+        }
+      ],
+      "packages": [
+        {
+          "name": "Bản Gợi Ý",
+          "price": "50.000đ",
+          "detail": "Hiện nước mở gợi ý, bạn tự bấm."
+        },
+        {
+          "name": "Bản Auto Cờ Úp",
+          "price": "150.000đ",
+          "detail": "Tự nhận diện khay quân & tự đánh trên điện thoại."
+        }
+      ],
+      "specs": {
+        "Nền tảng": "Android 8 trở lên",
+        "Bản quyền": "Vĩnh viễn",
+        "Hỗ trợ": "Zalo / Hotline 0339.785.919"
+      },
+      "demo_mode": "browser",
+      "demo_up": true,
+      "source": {
+        "name": "Pikafish Wiki · Khái niệm engine &开局库",
+        "url": "https://www.pikafish.com/wiki/faq/opening-book.html"
+      }
+    },
+    {
+      "slug": "ethinker",
+      "brand": "ETHINKER",
+      "badge": "Vĩnh Viễn",
+      "name": "Ethinker Auto Mọi App Cờ Tướng",
+      "price": "50.000đ",
+      "image": "assets/engine-ladder-data.png",
+      "short": "Engine cân bằng, dễ dùng cho người mới bắt đầu: tự đi mượt, gợi ý nước an toàn và phân tích sai sót sau mỗi ván.",
+      "for_whom": [
+        "Người mới học cờ tướng cần trợ lý chỉ nước đi",
+        "Người chơi giải trí muốn bản quyền giá thấp, cài nhanh",
+        "Người cần engine chạy nhẹ trên máy cấu hình trung bình"
+      ],
+      "features": [
+        {
+          "title": "Auto mọi app phổ biến",
+          "detail": "Nhận diện bàn cờ và tự đi trên các app cờ tướng thông dụng."
+        },
+        {
+          "title": "Gợi ý nước an toàn",
+          "detail": "Ưu tiên nước phòng thủ chắc chắn, phù hợp người đang luyện căn bản."
+        },
+        {
+          "title": "Chạy nhẹ, ít tốn RAM",
+          "detail": "Tối ưu cho laptop/PC cấu hình thấp, vẫn phản hồi nhanh."
+        },
+        {
+          "title": "Xem lại ván đấu",
+          "detail": "Lưu lịch sử nước đi để xem lại các nước sai và cách sửa."
+        },
+        {
+          "title": "Cấu hình đơn giản",
+          "detail": "Ít tùy chọn rối rắm, cài xong là chơi được ngay."
+        },
+        {
+          "title": "Hỗ trợ qua Zalo",
+          "detail": "Hướng dẫn cài đặt, kích hoạt và xử lý lỗi nhận diện."
+        }
+      ],
+      "packages": [
+        {
+          "name": "Bản Quyền Vĩnh Viễn",
+          "price": "50.000đ",
+          "detail": "Đầy đủ Auto + gợi ý, dùng trọn đời."
+        }
+      ],
+      "specs": {
+        "Nền tảng": "Windows 7/10/11",
+        "Bản quyền": "Vĩnh viễn",
+        "Hỗ trợ": "Zalo / Hotline 0339.785.919"
+      },
+      "demo_mode": "browser",
+      "demo_up": false,
+      "source": {
+        "name": "Xiangqi.com · Hướng dẫn & bài tập",
+        "url": "https://www.xiangqi.com/how-to-play-xiangqi"
+      }
+    },
+    {
+      "slug": "flyfishxq",
+      "brand": "FISH CHESS",
+      "badge": "Vĩnh Viễn",
+      "name": "FlyFishXq Auto Mọi App Cờ Tướng (Không Tiếng Việt)",
+      "price": "50.000đ",
+      "image": "assets/github-fairy.png",
+      "short": "Bản engine quốc tế không phụ thuộc tiếng Việt, phù hợp người chơi trên nền tảng Trung/Quốc tế và cần khả năng tương thích rộng.",
+      "for_whom": [
+        "Người chơi các app cờ tướng tiếng Trung / quốc tế",
+        "Người cần engine tương thích UCCI/UCI với nhiều GUI",
+        "Người thích phần mềm gọn, ít thành phần phụ"
+      ],
+      "features": [
+        {
+          "title": "Không phụ thuộc ngôn ngữ",
+          "detail": "Nhận diện bàn cờ theo hình học quân cờ, chạy tốt trên giao diện không có tiếng Việt."
+        },
+        {
+          "title": "Tương thích chuẩn UCCI/UCI",
+          "detail": "Dễ nạp vào nhiều GUI cờ tướng như Xiangqi Wizard / Fairy-Stockfish GUI."
+        },
+        {
+          "title": "Auto mọi app",
+          "detail": "Tự đọc bàn và đi quân trên các app phổ biến."
+        },
+        {
+          "title": "Đánh giá thế trận bằng số",
+          "detail": "Hiển thị điểm ưu thế để so sánh các phương án."
+        },
+        {
+          "title": "Gọn nhẹ, cài nhanh",
+          "detail": "Không cần cài thêm thư viện nặng."
+        },
+        {
+          "title": "Hỗ trợ cấu hình qua Zalo",
+          "detail": "Giúp chọn đúng chế độ nhận diện cho app bạn dùng."
+        }
+      ],
+      "packages": [
+        {
+          "name": "Bản Quyền Vĩnh Viễn",
+          "price": "50.000đ",
+          "detail": "Bản engine + Auto, không giới hạn thời gian."
+        }
+      ],
+      "specs": {
+        "Nền tảng": "Windows 7/10/11",
+        "Bản quyền": "Vĩnh viễn",
+        "Hỗ trợ": "Zalo / Hotline 0339.785.919"
+      },
+      "demo_mode": "browser",
+      "demo_up": false,
+      "source": {
+        "name": "Fairy-Stockfish · Engine đa biến thể",
+        "url": "https://github.com/fairy-stockfish/Fairy-Stockfish"
+      }
+    },
+    {
+      "slug": "pikafish-server",
+      "brand": "WINDOWS SERVER / TERMUX",
+      "badge": "Vĩnh Viễn · Server Engine & Book",
+      "name": "Pikafish Server – Máy Chủ Tính Nước Cờ (Windows Server / Termux)",
+      "price": "150.000đ – 300.000đ",
+      "image": "assets/pikafish-512.webp",
+      "short": "Chạy engine và kho book ngay trên máy chủ Windows hoặc điện thoại Termux; trình duyệt chỉ hiển thị bàn cờ và gọi nước đi qua API — không cài engine trên web.",
+      "for_whom": [
+        "Người muốn mở trang thử cho khách hàng mà không để lộ/tải engine về trình duyệt",
+        "Người chạy máy chủ Windows Server / VPS / máy tính nhà để phân tích từ xa",
+        "Người muốn dùng chính điện thoại Android (Termux) làm server tính nước",
+        "Người cần kho khai cuộc (opening book), kho trung cuộc/残局 và phân tích nhiều thiết bị cùng lúc"
+      ],
+      "features": [
+        {
+          "title": "Engine nằm hẳn trên server",
+          "detail": "Trình duyệt chỉ gửi FEN và nhận bestmove/điểm số; không tải engine về máy khách, phù hợp mô hình demo có kiểm soát."
+        },
+        {
+          "title": "Chạy được trên Windows Server & Termux",
+          "detail": "Có gói cài Windows service và script Termux (Python chuẩn, không cần tải thêm) để biến điện thoại thành server tính nước."
+        },
+        {
+          "title": "NNUE & sức mạnh hàng đầu",
+          "detail": "Kiến trúc NNUE kế thừa Stockfish; theo bảng xếp hạng công khai của cộng đồng, Pikafish là engine cờ tướng mạnh nhất hiện nay."
+        },
+        {
+          "title": "Kho book khai cuộc & tra cứu",
+          "detail": "Tra cứu khai cuộc (中炮, 屏风马, 顺手炮, 仙人指路, 飞相局…), hỗ trợ nối cloud book / 残局库 khi có nguồn."
+        },
+        {
+          "title": "API HTTP cho mọi giao diện",
+          "detail": "Endpoint /health, /bestmove, /book, /analyze trả JSON, dễ nối vào web bán hàng, app hoặc GUI."
+        },
+        {
+          "title": "Nhiều khách hàng cùng lúc",
+          "detail": "Một server phục vụ nhiều trang thử / nhiều thiết bị; có giới hạn sâu và hàng đợi để tránh quá tải."
+        },
+        {
+          "title": "Tùy chọn nối engine UCI ngoài",
+          "detail": "Nếu bạn đã có Pikafish bản UCI trên máy, server tự nhận và chuyển sang giao tiếp UCI để tăng sâu phân tích."
+        },
+        {
+          "title": "Hỗ trợ triển khai 1-1",
+          "detail": "Nhắn Zalo 0339.785.919 để được cài server, mở cổng/cấu hình HTTPS tunnel và nối vào website."
+        }
+      ],
+      "packages": [
+        {
+          "name": "Gói Termux (Điện thoại làm server)",
+          "price": "150.000đ",
+          "detail": "Cài đặt & cấu hình server trên Android Termux, nối với trang thử của bạn."
+        },
+        {
+          "name": "Gói Windows Server",
+          "price": "200.000đ",
+          "detail": "Cài đặt trên Windows/Windows Server, chạy nền và phục vụ website."
+        },
+        {
+          "name": "Gói Full Server + Book + Hỗ trợ triển khai",
+          "price": "300.000đ",
+          "detail": "Kèm kho book, cấu hình tên miền/HTTPS tunnel và hỗ trợ từ xa."
+        }
+      ],
+      "specs": {
+        "Nền tảng": "Windows Server / Windows 10-11 / Android Termux",
+        "Giao thức": "HTTP JSON (CORS) + tùy chọn UCCI/UCI",
+        "Bản quyền": "Vĩnh viễn",
+        "Hỗ trợ": "Zalo / Hotline 0339.785.919"
+      },
+      "demo_mode": "server",
+      "demo_up": false,
+      "source": {
+        "name": "Pikafish.org · Engine mã nguồn mở & Wiki",
+        "url": "https://pikafish.org/"
+      }
+    },
+    {
+      "slug": "book-khai-cuoc",
+      "brand": "KHAI CUỘC & BOOK",
+      "badge": "Vĩnh Viễn · Book",
+      "name": "Kho Khai Cuộc (Book) Cờ Tướng & Cờ Úp – Dùng Cho Engine/GUI",
+      "price": "50.000đ – 200.000đ",
+      "image": "assets/xiangqi-what.webp",
+      "short": "Bộ sách khai cuộc (book) chọn lọc cho cờ tướng/cờ úp: giúp engine ra quân chuẩn, tránh bẫy khai cuộc, tăng sức mạnh thực chiến khi đấu online.",
+      "for_whom": [
+        "Người dùng engine muốn tăng sức mạnh khai cuộc khi auto/đấu",
+        "Người chơi cờ úp cần book mở quân an toàn theo xác suất",
+        "Người muốn bộ book gọn, dễ nạp vào GUI/engine phổ biến"
+      ],
+      "features": [
+        {
+          "title": "Book khai cuộc cờ ngửa chọn lọc",
+          "detail": "Tổng hợp các tuyến khai cuộc phổ biến (Pháo đầu, Mã đầu, Binh tốt...) giúp engine đi đúng lý thuyết."
+        },
+        {
+          "title": "Book/biến mở quân cho cờ úp",
+          "detail": "Gợi ý hướng mở quân an toàn, hạn chế rủi ro khi quân chưa lộ."
+        },
+        {
+          "title": "Tương thích engine/GUI phổ biến",
+          "detail": "Hỗ trợ định dạng dùng cho Pikafish/các GUI cờ tướng thông dụng (hướng dẫn nạp kèm theo)."
+        },
+        {
+          "title": "Phân loại theo trình độ",
+          "detail": "Có bản nhẹ cho máy yếu/điện thoại và bản đầy đủ cho PC/server."
+        },
+        {
+          "title": "Cập nhật & tối ưu theo phản hồi",
+          "detail": "Bổ sung biến hay gặp khi chơi app online theo nhu cầu khách."
+        },
+        {
+          "title": "Hỗ trợ nạp book từ xa",
+          "detail": "Nhắn Zalo 0339.785.919 để được hướng dẫn nạp book vào đúng phần mềm bạn dùng."
+        }
+      ],
+      "packages": [
+        {
+          "name": "Book Cơ Bản",
+          "price": "50.000đ",
+          "detail": "Bộ khai cuộc gọn, đủ dùng cho cờ ngửa."
+        },
+        {
+          "name": "Book Ngửa + Úp",
+          "price": "120.000đ",
+          "detail": "Khai cuộc cờ ngửa + hướng dẫn/mẫu mở quân cờ úp."
+        },
+        {
+          "name": "Book VIP Full",
+          "price": "200.000đ",
+          "detail": "Bộ đầy đủ, ưu tiên cập nhật và hỗ trợ nạp 1-1."
+        }
+      ],
+      "specs": {
+        "Nền tảng": "Windows / Android / Termux (tùy engine)",
+        "Bản quyền": "Vĩnh viễn",
+        "Hỗ trợ": "Zalo 0339.785.919"
+      },
+      "demo_mode": "browser",
+      "demo_up": false,
+      "source": {
+        "name": "Pikafish Wiki · Khai cuộc (Book)",
+        "url": "https://www.pikafish.com/wiki/faq/opening-book.html"
+      }
+    },
+    {
+      "slug": "cai-dat-tu-xa",
+      "brand": "DỊCH VỤ HỖ TRỢ",
+      "badge": "Hỗ trợ 1-1",
+      "name": "Dịch Vụ Cài Đặt, Cấu Hình & Chạy Server Cờ Tướng Từ Xa",
+      "price": "30.000đ – 150.000đ",
+      "image": "assets/xiangqi-player.webp",
+      "short": "Hỗ trợ cài đặt phần mềm cờ tướng/cờ úp, cấu hình engine, nạp book, dựng server Pikafish trên Windows/Termux và kiểm tra chạy thực tế.",
+      "for_whom": [
+        "Người mới chưa rành cài engine/GUI/book",
+        "Người muốn dựng server tính nước trên điện thoại Termux hoặc Windows",
+        "Người cần kiểm tra lỗi nhận diện/auto và tối ưu cấu hình"
+      ],
+      "features": [
+        {
+          "title": "Cài đặt & kích hoạt phần mềm",
+          "detail": "Hướng dẫn hoặc hỗ trợ cài đặt từ xa, đảm bảo chạy được trên máy của bạn."
+        },
+        {
+          "title": "Dựng server engine trên Termux/Windows",
+          "detail": "Cài Pikafish server, mở cổng, kiểm tra API /bestmove trả nước đi thực tế."
+        },
+        {
+          "title": "Nạp book & tối ưu tham số",
+          "detail": "Chỉnh hash, threads, depth/movetime, nạp book phù hợp cấu hình máy."
+        },
+        {
+          "title": "Khắc phục lỗi thường gặp",
+          "detail": "Lỗi không nhận diện, không đi quân, server không trả nước, xung đột phiên bản."
+        },
+        {
+          "title": "Hướng dẫn sử dụng an toàn",
+          "detail": "Giải thích rõ từng chức năng, cách bật/tắt auto, cách thử trước khi dùng."
+        },
+        {
+          "title": "Liên hệ trực tiếp qua Zalo",
+          "detail": "Nhắn Zalo 0339.785.919 để được tư vấn gói phù hợp, không mất phí ẩn."
+        }
+      ],
+      "packages": [
+        {
+          "name": "Hướng dẫn cơ bản",
+          "price": "30.000đ",
+          "detail": "Hướng dẫn cài và chạy 1 phần mềm."
+        },
+        {
+          "name": "Cài đặt từ xa",
+          "price": "80.000đ",
+          "detail": "Hỗ trợ cài đặt/cấu hình từ xa cho 1 máy."
+        },
+        {
+          "name": "Trọn gói Server + Engine",
+          "price": "150.000đ",
+          "detail": "Dựng server Pikafish + nạp book + test chạy thực tế."
+        }
+      ],
+      "specs": {
+        "Nền tảng": "Windows / Android / Termux",
+        "Hình thức": "Hỗ trợ từ xa qua Zalo",
+        "Liên hệ": "Zalo 0339.785.919"
+      },
+      "demo_mode": "server",
+      "demo_up": false,
+      "source": {
+        "name": "Pikafish.org · Engine cờ tướng",
+        "url": "https://pikafish.org/"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "Pikafish.org & Wiki",
+      "url": "https://pikafish.org/",
+      "image": "assets/pikafish-logo.png",
+      "desc": "Trang engine NNUE mạnh nhất, bảng xếp hạng engine, giải thích engine/GUI/开局库/云库/NNUE và diễn đàn chính thức."
+    },
+    {
+      "name": "Đông萍象棋网 (dpxq.com)",
+      "url": "https://dpxq.com/",
+      "image": "assets/engine-ladder.png",
+      "desc": "Diễn đàn cờ tướng lớn với hơn 890.000 ván đấu, kho棋谱, tạp chí và mục lục các trang cờ tướng uy tín."
+    },
+    {
+      "name": "Xiangqi.com (Tiếng Việt)",
+      "url": "https://www.xiangqi.com/vn/",
+      "image": "assets/xiangqi-world.webp",
+      "desc": "Cộng đồng quốc tế 2 triệu người/năm: luật chơi, bài học, giải đấu, phân tích engine và hình ảnh minh họa."
+    },
+    {
+      "name": "01xq.com / 广东象棋网",
+      "url": "https://www.01xq.com/",
+      "image": "assets/xiangqi-what.webp",
+      "desc": "Cơ sở dữ liệu ván đấu và lịch giải đấu cập nhật hằng ngày, kể cả giải Việt Nam."
+    },
+    {
+      "name": "Fairy-Stockfish",
+      "url": "https://github.com/fairy-stockfish/Fairy-Stockfish",
+      "image": "assets/github-fairy.png",
+      "desc": "Engine mã nguồn mở hỗ trợ Xiangqi và nhiều biến thể, chuẩn UCI/UCCI, có bản WebAssembly."
+    },
+    {
+      "name": "Wikipedia · Cờ tướng",
+      "url": "https://vi.wikipedia.org/wiki/C%E1%BB%9D_t%C6%B0%E1%BB%9Bng",
+      "image": "assets/wiki-board.png",
+      "desc": "Luật, bàn cờ, quân cờ, ký hiệu FEN và lịch sử cờ tướng."
+    }
+  ]
+}

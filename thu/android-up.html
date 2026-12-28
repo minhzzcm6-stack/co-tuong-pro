@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="vi"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trải nghiệm ĐIỆN THOẠI | CỜ ÚP · PHẦN MỀM CỜ TƯỚNG PRO</title>
+<meta name="description" content="Cờ úp tự nhận diện khay quân và tự đánh ngay trên Android, có bản gợi ý cho người muốn tự tay mở quân.">
+<meta property="og:title" content="Trải nghiệm ĐIỆN THOẠI | CỜ ÚP · PHẦN MỀM CỜ TƯỚNG PRO">
+<meta property="og:description" content="Cờ úp tự nhận diện khay quân và tự đánh ngay trên Android, có bản gợi ý cho người muốn tự tay mở quân.">
+<meta property="og:image" content="../assets/avatar.svg">
+<link rel="icon" href="../assets/avatar.svg">
+<link rel="stylesheet" href="../css/style.css">
+</head><body>
+<header class="topbar"><div class="wrap topbar-in">
+  <a class="brand" href="../index.html"><img src="../assets/avatar.svg" alt="Avatar" class="brand-avatar">
+    <span>PHẦN MỀM CỜ TƯỚNG PRO<small>CỜ TƯỚNG · CỜ ÚP · ENGINE · AUTO</small></span></a>
+  <nav class="nav"><a href="../index.html">Trang chủ</a><a href="../index.html#san-pham">Sản phẩm</a><a href="../index.html#trang-thu" class="act">Trang thử</a><a href="../index.html#lien-he">Liên hệ</a></nav>
+  <a class="hotline-top" href="https://zalo.me/0339785919" target="_blank" rel="noopener">Zalo 0339.785.919</a>
+</div></header>
+<div class="wrap">
+<div class="crumb"><a href="../index.html">Trang chủ</a> › <a href="../san-pham/android-up.html">ĐIỆN THOẠI | CỜ ÚP</a> › Trải nghiệm</div>
+<div class="sec-head"><div>
+ <h2>Trải nghiệm · ĐIỆN THOẠI | CỜ ÚP</h2>
+ <p>Phần Mềm Cờ Úp Trên Điện Thoại (Có Auto)</p>
+</div>
+<div class="btnrow"><a class="btn btn-zalo btn-sm" href="https://zalo.me/0339785919" target="_blank" rel="noopener">💬 MUA NGAY · Zalo</a><a class="btn btn-ghost btn-sm" href="../san-pham/android-up.html">← Chi tiết</a></div>
+</div>
+<div class="demo-wrap">
+ <div class="board-card"><canvas id="board" class="board" width="450" height="500"></canvas>
+   <div class="row" style="margin-top:12px">
+     <button class="btn btn-ghost btn-sm" id="btnNew">Ván mới</button>
+     <button class="btn btn-ghost btn-sm" id="btnUndo">Lùi nước</button>
+     <button class="btn btn-ghost btn-sm" id="btnHint">Gợi ý</button>
+     <button class="btn btn-ghost btn-sm" id="btnCheck">Kiểm tra chiếu</button>
+   </div>
+ </div>
+ <div class="demo-panel">
+  <div class="status"><span class="dot on"></span><span id="status">Đang tải bàn cờ…</span><div id="kv" style="margin-top:8px"></div></div>
+  <div class="panel" style="margin:0">
+   <label class="lbl">Nền tính nước</label>
+   <select id="mode"><option value="browser">Trình duyệt (thử ngay)</option><option value="server">Server Termux / Windows</option></select>
+   <div style="height:10px"></div>
+   <label class="lbl">Bạn cầm</label>
+   <select id="player"><option value="r">Đỏ (đi trước)</option><option value="b">Đen</option></select>
+   <div style="height:10px"></div>
+   <label class="lbl">Mức độ / độ sâu</label>
+   <select id="level"><option value="1">1 · Nhanh</option><option value="2" selected>2 · Cân bằng</option><option value="3">3 · Khai cuộc + sâu</option><option value="4">4 · Sâu nhất</option></select>
+   <div style="height:10px"></div>
+   <label class="lbl">Địa chỉ server (Termux / Windows Server)</label>
+   <div class="row" style="flex-wrap:nowrap"><input type="text" id="serverUrl" placeholder="http://192.168.1.20:8080"><button class="btn btn-ghost btn-sm" id="btnRefresh">Kiểm tra</button></div>
+   <div id="upRow" style="display:none;margin-top:10px">
+      <label class="lbl">Chế độ Cờ Úp (giấu quân máy)</label>
+      <label style="font-size:13px;color:var(--text);display:flex;gap:8px;align-items:center">
+        <input type="checkbox" id="upMode" checked> Giấu quân của máy cho đến khi ăn/quân lộ
+      </label>
+    </div>
+   <div class="row" style="margin-top:10px"><button class="btn btn-ghost btn-sm" id="btnFallback">Chạy bằng trình duyệt</button></div>
+  </div>
+  <div class="panel" style="margin:0"><h3>Lịch sử nước đi</h3><div class="moves" id="moves"></div><div class="hint" id="hint" style="margin-top:8px"></div></div>
+ </div>
+</div>
+
+<div class="panel">
+ <h3>Về trang trải nghiệm này</h3>
+ <p class="hint">Bản thử chạy ngay trong trình duyệt: đủ luật cờ tướng (9×10, cung tướng, cản mã, pháo ăn qua ngòi, đối tướng, chiếu hết), có kho khai cuộc và tìm nước đi theo 4 mức độ. Bạn có thể chuyển sang <b>Chế độ Server Termux</b> để thử cơ chế gọi nước từ điện thoại.</p>
+ <p class="hint">Muốn bản đầy đủ / auto / book nâng cao? Nhắn Zalo <a href="https://zalo.me/0339785919" target="_blank" rel="noopener" style="color:var(--gold2)">0339.785.919</a>.</p>
+</div>
+<div class="cart-note" style="margin-bottom:26px">
+ <b>Mua / hỗ trợ cài đặt: Zalo 0339.785.919</b> · Nhắn Zalo để được tư vấn gói phù hợp, hướng dẫn cài phần mềm, kết nối server và chỉnh cấu hình.
+</div>
+</div>
+<footer><div class="wrap footer-in">
+  <div class="footer-brand">
+    <img src="../assets/avatar.svg" alt="Avatar" class="footer-avatar">
+    <div>
+      <h4>PHẦN MỀM CỜ TƯỚNG PRO</h4>
+      <p>Cờ Tướng · Cờ Úp · Engine · Auto · Book khai cuộc — thử miễn phí trước khi mua</p>
+      <p>Liên hệ / chăm sóc khách hàng: <b>Zalo 0339.785.919</b> · <a href="https://zalo.me/0339785919" target="_blank" rel="noopener" style="color:var(--gold2)">zalo.me/0339785919</a></p>
+    </div>
+  </div>
+  <p class="footer-note">Ảnh minh họa & mô tả được biên tập từ nguồn công khai (Pikafish, Xiangqi.com, Wikipedia, cộng đồng cờ tướng). Sản phẩm là gói phần mềm/dịch vụ hỗ trợ cờ tướng & cờ úp.</p>
+</div></footer>
+<div class="sticky-contact"><a class="btn btn-zalo" href="https://zalo.me/0339785919" target="_blank" rel="noopener">💬 NHẮN ZALO 0339.785.919 · Zalo</a><a class="btn btn-gold" href="tel:+84339785919">📞 GỌI 0339.785.919</a></div>
+<script>window.DEMO_CONFIG = {"demoMode": "browser", "demoUp": true, "defaultServer": "http://localhost:8080", "productName": "Phần Mềm Cờ Úp Trên Điện Thoại (Có Auto)", "slug": "android-up"};</script>
+<script src="../js/xiangqi.js"></script>
+<script src="../js/engine.js"></script>
+<script src="../js/demo.js"></script>
+</body></html>
